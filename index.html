@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ambouttopredict</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ambouttopredict</h1>
+    <p>Answer a few questions and let our AI predict your future!</p>
+    
+    <form id="careerForm">
+      <label>Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Age:</label>
+      <input type="number" id="age" min="10" max="100" required>
+
+      <label>Which type of tasks do you enjoy most?</label>
+      <select id="taskType" required>
+        <option value="creative">Creative (Design, Art, Writing)</option>
+        <option value="analytical">Analytical (Math, Science, Research)</option>
+        <option value="social">Social (Leadership, Teamwork)</option>
+        <option value="technical">Technical (Coding, Engineering)</option>
+      </select>
+
+      <label>Your decision style?</label>
+      <select id="decisionStyle" required>
+        <option value="fast">Quick and spontaneous</option>
+        <option value="slow">Deliberate and careful</option>
+        <option value="balanced">Balanced approach</option>
+      </select>
+
+      <label>Preferred work environment?</label>
+      <select id="workEnv" required>
+        <option value="team">Team-oriented</option>
+        <option value="solo">Independent</option>
+        <option value="flexible">Flexible/Remote</option>
+      </select>
+
+      <label>Do you enjoy risk-taking?</label>
+      <select id="risk" required>
+        <option value="high">Yes, often</option>
+        <option value="medium">Sometimes</option>
+        <option value="low">Rarely</option>
+      </select>
+
+      <label>Which appeals most to you?</label>
+      <select id="interest" required>
+        <option value="science">Science & Technology</option>
+        <option value="arts">Arts & Creativity</option>
+        <option value="business">Business & Leadership</option>
+        <option value="humanities">Humanities & Social Impact</option>
+      </select>
+
+      <p class="disclaimer">We do not store or share your data. This is a simulation for demo purposes only.</p>
+
+      <button type="submit">Predict My Future</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+`s
